@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بوابة نتائج الجامعة</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>🎓 بوابة نتائج الجامعة</h1>
+            <p>University Student Results Portal</p>
+        </header>
+
+        <section class="search-box">
+            <h2>الاستعلام عن النتيجة</h2>
+            <p>من فضلك أدخلي رقم الجلوس لمعرفة نتيجتك</p>
+
+            <input type="text" id="studentId"
+                placeholder="أدخلي رقم الجلوس">
+
+            <button id="searchBtn">عرض النتيجة</button>
+
+            <p id="message"></p>
+        </section>
+
+        <section id="resultSection" class="result-box" hidden>
+            <h2>نتيجة الطالب</h2>
+
+            <p id="studentName"></p>
+            <p id="studentNumber"></p>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>المادة</th>
+                        <th>الدرجة</th>
+                    </tr>
+                </thead>
+
+                <tbody id="gradesTable"></tbody>
+            </table>
+
+            <div class="summary">
+                <p id="total"></p>
+                <p id="percentage"></p>
+                <p id="grade"></p>
+            </div>
+        </section>
+
+        <footer>
+            <p>جميع الحقوق محفوظة © 2026</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
