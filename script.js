@@ -88,4 +88,13 @@ document.getElementById("searchBtn").addEventListener("click", function() {
         "التقدير: " + gradeText;
 
     resultSection.hidden = false;
+});// Welcome Message
+document.getElementById("welcomeBtn").addEventListener("click", function() {
+    document.getElementById("welcomeMessage").innerText =
+        "Welcome to University Student Results Portal!";
+});
+
+// Change Background
+document.getElementById("themeBtn").addEventListener("click", function() {
+    document.body.classList.toggle("dark-mode");
 });

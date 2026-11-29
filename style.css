@@ -131,4 +131,28 @@ footer {
         padding: 9px 5px;
         font-size: 14px;
     }
+}#welcomeBtn,
+#themeBtn {
+    margin: 10px;
+}
+
+body.dark-mode {
+    background-color: #292435;
+    color: white;
+}
+
+body.dark-mode .search-box,
+body.dark-mode .result-box {
+    background-color: #40384d;
+    color: white;
+}
+
+body.dark-mode .search-box p,
+body.dark-mode .result-box p {
+    color: white;
+}
+
+body.dark-mode .summary {
+    background-color: #51445f;
+    color: white;
 }
